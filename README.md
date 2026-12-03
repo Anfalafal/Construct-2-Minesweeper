@@ -7,7 +7,7 @@ localhost:8000
 ```
 
 # Cara Main
-Klik kiri untuk membuka tile/n
-Klik kanan untuk memasang bendera (klik kanan lagi di tile yang sama untuk meremove benderanya)
-T untuk toggle melihat letak bomnya.
-R untuk restart game.
+Klik kiri untuk membuka tile  
+Klik kanan untuk memasang bendera (klik kanan lagi di tile yang sama untuk meremove benderanya)  
+T untuk toggle melihat letak bomnya.  
+R untuk restart game.  
